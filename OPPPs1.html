@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Employee{
+            #id;
+            #name;
+            #salary;
+// constructor - Initilize object propertes
+            constructor(id,name,salary){
+                this.id=id;
+                this.name=name;
+                this.salary=salary;
+            }
+//Define Method
+            displayDetails(){
+                document.writeln("<br> *****************************************");
+                document.writeln("<br> Employee ID   : " + this.id);
+                document.writeln("<br> Employee Name    : "+ this.name);
+            this.salary = this.salary+(this.salary*.10);
+            document.writeln("<br> Employee Salary : "+ this.salary);
+
+            }
+
+            //Define Objects
+          
+        }
+          var e1 = new Employee(101, "Martin",50000);//Invookes constructor
+          
+          var e2 = new Employee(102, "John",65000);//Invookes constructor
+          
+          var e3 = new Employee(103, "James",78000);//Invookes constructor
+          e1.displayDetails();
+          e2.displayDetails();
+          e3.displayDetails();
+    </script>
+</body>
+</html>
